@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-smtp
-  version: "3.2.2"
+  version: "3.2.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_smtp-${{ version }}.tar.gz
-  sha256: bddbfcf118e77e4ab01f95bc48504a7fc31e5b13c682ddd5699b7b49ce40deec
+  sha256: 90822ed301f43b6e115fc262d34aa9d495eac7c2e3502ae3b922946c681a465b
 
 build:
   noarch: python
